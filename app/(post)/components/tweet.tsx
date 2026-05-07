@@ -23,14 +23,14 @@ async function getAndCacheTweet(id: string): Promise<TweetType | undefined> {
     // @ts-ignore
     if (tweet && !tweet.tombstone) {
       // we populate the cache if we have a fresh tweet
-      await redis.set(`tweet:${id}`, tweet);
+      await redis?.set(`tweet:${id}`, tweet);
       return tweet;
     }
   } catch (error) {
     console.error("tweet fetch error", error);
   }
 
-  const cachedTweet: TweetType | null = await redis.get(`tweet:${id}`);
+  const cachedTweet: TweetType | null = await redis?.get(`tweet:${id}`) ?? null;
 
   // @ts-ignore
   if (!cachedTweet || cachedTweet.tombstone) return undefined;

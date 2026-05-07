@@ -16,7 +16,12 @@ type Views = {
 };
 
 export const getPosts = async () => {
-  const allViews: null | Views = await redis.hgetall("views");
+  let allViews: null | Views = null;
+  try {
+    allViews = redis ? await redis.hgetall("views") : null;
+  } catch {
+    allViews = null;
+  }
   const posts = postsData.posts.map((post): Post => {
     const views = Number(allViews?.[post.id] ?? 0);
     return {
