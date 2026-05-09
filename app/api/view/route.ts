@@ -75,12 +75,12 @@ export async function GET(req: NextRequest) {
 
   // Fallback to redis if no unique views yet
   let views = uniqueViews;
-  if (views === 0 && redis) {
+  if (redis) {
     try {
-      const redisViews = (await redis.hget("views", id)) ?? 0;
-      views = Number(redisViews);
+      const redisViews = Number((await redis.hget("views", id)) ?? 0);
+      views = Math.max(views, redisViews);
     } catch {
-      views = 0;
+      // keep uniqueViews
     }
   }
 
