@@ -3,77 +3,92 @@
     {
       "id": "the-ai-cloud",
       "date": "Oct 17, 2025",
-      "title": "The AI Cloud"
+      "title": "The AI Cloud",
+      "type": "tech"
     },
     {
       "id": "making-the-web-faster",
       "date": "June 23, 2021",
-      "title": "Making the web. Faster."
+      "title": "Making the web. Faster.",
+      "type": "tech"
     },
     {
       "id": "next-for-vercel",
       "date": "December 16, 2020",
-      "title": "Next for Vercel"
+      "title": "Next for Vercel",
+      "type": "tech"
     },
     {
       "id": "books-people-reread",
       "date": "August 2, 2020",
-      "title": "Books people re-read"
+      "title": "Books people re-read",
+      "type": "thoughts"
     },
     {
       "id": "develop-preview-test",
       "date": "June 11, 2020",
-      "title": "Develop, preview, test"
+      "title": "Develop, preview, test",
+      "type": "tech"
     },
     {
       "id": "static-hoisting",
       "date": "May 2, 2020",
-      "title": "Static hoisting"
+      "title": "Static hoisting",
+      "type": "tech"
     },
     {
       "id": "an-ode-to-code-golf",
       "date": "April 26, 2020",
-      "title": "An ode to code golf"
+      "title": "An ode to code golf",
+      "type": "thoughts"
     },
     {
       "id": "vercel",
       "date": "April 21, 2020",
-      "title": "Vercel"
+      "title": "Vercel",
+      "type": "tech"
     },
     {
       "id": "2019-in-review",
       "date": "January 2, 2020",
-      "title": "2019 in review"
+      "title": "2019 in review",
+      "type": "thoughts"
     },
     {
       "id": "its-hard-to-forego-efficiency",
       "date": "March 28, 2017",
-      "title": "It's hard to forego efficiency"
+      "title": "It's hard to forego efficiency",
+      "type": "thoughts"
     },
     {
       "id": "2016-in-review",
       "date": "January 6, 2017",
-      "title": "2016 in review"
+      "title": "2016 in review",
+      "type": "thoughts"
     },
     {
       "id": "addressable-errors",
       "date": "February 4, 2016",
-      "title": "Addressable errors"
+      "title": "Addressable errors",
+      "type": "tech"
     },
     {
       "id": "pure-ui",
       "date": "July 13, 2015",
-      "title": "Pure UI"
+      "title": "Pure UI",
+      "type": "tech"
     },
     {
       "id": "ecmascript-6",
       "date": "February 22, 2015",
-      "title": "ECMAScript 6"
+      "title": "ECMAScript 6",
+      "type": "tech"
     },
     {
       "id": "7-principles-of-rich-web-applications",
       "date": "November 4, 2014",
-      "title": "7 principles of rich web applications"
+      "title": "7 principles of rich web applications",
+      "type": "tech"
     }
   ]
 }
